@@ -24,7 +24,7 @@ Quick start:
 
 ```bash
 # local development:
-npm install
+npm ci
 npm run dev
 
 # maintain dependencies:
