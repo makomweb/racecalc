@@ -11,7 +11,7 @@ Static website for pace/time/distance calculations.
 - Theming: bright, dark, system.
 - Live: [GitHub Pages](https://makomweb.github.io/racecalc).
 
-Screenshots:
+## Screenshots
 
 <table>
 	<tr>
@@ -20,7 +20,7 @@ Screenshots:
 	</tr>
 </table>
 
-Quick start:
+## Quick start
 
 ```bash
 # local development:
